@@ -1,0 +1,11 @@
+import{Bg as e,Cw as t,Eb as n,Ky as r,Nw as i,eb as a,kw as o,ob as s,wb as c}from"./index-CGaqQAhr.js";function l(l){let u=new t,{vertex:d,fragment:f,varyings:p}=u;return u.fragment.include(s,l),u.include(a,l),u.include(e,l),n(d,l),u.attributes.add(`position`,`vec3`),u.attributes.add(`uv0`,`vec2`),p.add(`vUV`,`vec2`),p.add(`vpos`,`vec3`),d.main.add(i`vUV = uv0;
+vpos = position;
+forwardViewPosDepth((view * vec4(position, 1.0)).xyz);
+gl_Position = proj * view * vec4(position, 1.0);`),f.uniforms.add(new o(`size`,e=>e.size)),f.uniforms.add(new c(`color1`,e=>e.color1)),f.uniforms.add(new c(`color2`,e=>e.color2)),f.include(r),f.main.add(i`discardByTerrainDepth();
+vec2 uvScaled = vUV / (2.0 * size);
+vec2 uv = fract(uvScaled - 0.25);
+vec2 ab = clamp((abs(uv - 0.5) - 0.25) / fwidth(uvScaled), -0.5, 0.5);
+float fade = smoothstep(0.25, 0.5, max(fwidth(uvScaled.x), fwidth(uvScaled.y)));
+float t = mix(abs(ab.x + ab.y), 0.5, fade);
+fragColor = mix(color2, color1, t);
+outputColorHighlightOID(fragColor, vpos, fragColor.rgb);`),u}var u=Object.freeze(Object.defineProperty({__proto__:null,build:l},Symbol.toStringTag,{value:`Module`}));export{l as n,u as t};

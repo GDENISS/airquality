@@ -1,0 +1,1 @@
+import{Dj as e}from"./index-CGaqQAhr.js";import{n as t}from"./LineSnappingHint-BE5ih3FW.js";var n=class n extends t{constructor(e,t,n=3){super(t,n),this.intersectionPoint=e}equals(t){return t instanceof n&&e(this.intersectionPoint,t.intersectionPoint)}};export{n as t};

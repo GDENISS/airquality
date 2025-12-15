@@ -1,0 +1,1 @@
+import"./geodeticCurveType-Co2p5U7X.js";import{a as e,i as t,r as n,t as r}from"./geodeticAreaOperator-D8D0Uxao.js";export{n as execute,r as isLoaded,t as load,e as supportsCurves};

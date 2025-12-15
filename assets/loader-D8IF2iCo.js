@@ -1,0 +1,1 @@
+import"./resourceUtils-BN7laklz.js";import{t as e}from"./loader-y7tM0non.js";export{e as loadGLTF};

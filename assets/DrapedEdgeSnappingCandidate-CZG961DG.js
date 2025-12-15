@@ -1,0 +1,1 @@
+import{t as e}from"./LineSnappingHint-BE5ih3FW.js";import{t}from"./constraints-C0XzAOj-.js";import{n}from"./EdgeSnappingCandidate-D1i7mG2U.js";var r=class extends n{constructor(e){super({...e,isDraped:!0,constraint:new t(e.edgeStart,e.edgeEnd,e.getGroundElevation)})}get hints(){return[new e(1,this.constraint.start,this.constraint.end,this.isDraped,this.domain)]}};export{r as t};

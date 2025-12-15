@@ -1,0 +1,1 @@
+import{w as e}from"./dom-C7FzD0-N.js";function t(e){return e[e.openProp||`open`]}async function n(n){await n.updateComplete,t(n)?n.onBeforeOpen():n.onBeforeClose(),await n.updateComplete,n.transitionEl&&await e(n.transitionEl,n.transitionProp),t(n)?n.onOpen():n.onClose()}export{n as t};

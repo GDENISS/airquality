@@ -1,0 +1,1 @@
+import{BW as e,dz as t,oV as n,rV as r,yL as i}from"./index-CGaqQAhr.js";var a=class extends i{constructor(e){super(e),this.sourcePoint=null,this.mapPoint=null}};e([n()],a.prototype,`sourcePoint`,void 0),e([n({type:t})],a.prototype,`mapPoint`,void 0),a=e([r(`esri.layers.support.ControlPoint`)],a);export{a as t};

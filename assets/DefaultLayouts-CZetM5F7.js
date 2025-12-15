@@ -1,0 +1,1 @@
+import{RS as e}from"./index-CGaqQAhr.js";var t=e().vec3f(`position`).freeze(),n=e().vec3f(`position`).vec2f16(`uv0`).freeze(),r=e().vec3f(`position`).vec4u8(`color`).freeze(),i=e().vec3f(`position`).vec2f(`uv0`).freeze(),a=e().vec3f(`position`).vec2f(`uv0`).vec4u8(`olidColor`).freeze();export{r as a,i,n,t as r,a as t};

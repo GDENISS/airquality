@@ -1,0 +1,1 @@
+import{Dp as e}from"./index-CGaqQAhr.js";var t=class extends e{constructor(e,t,n,r,i,a){super(e.usedMemory,e.displayedFeatures,e.totalFeatures,e.maximumFeatures,e.nodes,e.core),this.storedFeatures=t,this.totalVertices=n,this.partial=r,this.mode=i,this.symbolComplexity=a}};export{t};

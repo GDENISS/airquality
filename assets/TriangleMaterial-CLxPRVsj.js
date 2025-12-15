@@ -1,0 +1,1 @@
+import{B_ as e,gb as t,z_ as n}from"./index-CGaqQAhr.js";var r=class extends t{intersect(t,n,r,i,a,o){return e(t,r,i,a,void 0,o)}intersectDraped(e,t,r,i){return n(r[0],r[1],e,i)}};export{r as t};

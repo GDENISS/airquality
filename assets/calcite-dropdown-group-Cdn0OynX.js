@@ -1,0 +1,1 @@
+import"./observers-CuxqJGSO.js";import"./resources7-D28riB9G.js";import{t as e}from"./calcite-dropdown-group-DmUOEwVx.js";export{e as DropdownGroup};

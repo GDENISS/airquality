@@ -1,0 +1,3 @@
+import{Cw as e,Ew as t,Nw as n,jw as r,ww as i}from"./index-CGaqQAhr.js";var a=class extends i{};function o(){let i=new e;return i.include(r),i.fragment.uniforms.add(new t(`colorTexture`,e=>e.color),new t(`splatOutputColor`,e=>e.splatColor)),i.fragment.main.add(n`vec4 color = texture(colorTexture, uv);
+vec4 splatColor = texture(splatOutputColor, uv);
+fragColor = splatColor + color * (1.0 - splatColor.a);`),i}var s=Object.freeze(Object.defineProperty({__proto__:null,GaussianSplatCompositionPassParameters:a,build:o},Symbol.toStringTag,{value:`Module`}));export{a as n,s as r,o as t};

@@ -1,0 +1,1 @@
+import{Uv as e,uB as t,xP as n}from"./index-CGaqQAhr.js";import{r}from"./vertexSpaceConversion-Du6zAci-.js";function i(i,a){let o=r(i,e.absolute);if(!o)return null;let s=o.position;return t(i.spatialReference,a)||(s=new Float64Array(o.position.length),n(o.position,i.spatialReference,0,s,a,0))?s:null}export{i as t};

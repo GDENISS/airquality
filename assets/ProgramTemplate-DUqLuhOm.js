@@ -1,0 +1,1 @@
+import{Fc as e}from"./index-CGaqQAhr.js";function t(t,n,r,i=``){return new e(t,i+n.vertexShader,i+n.fragmentShader,r)}export{t};

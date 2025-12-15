@@ -1,0 +1,1 @@
+import{t as e}from"./SimpleGeometryCursor-B5j_vrtF.js";import{Bt as t}from"./UnitFactory-UZe4i9z1.js";var n=new t;function r(e,t,r,i){return n.execute(e,t,r,i,null)}function i(t,r,i,a){let o=n.executeMany(new e(t),r,i,a,null);return Array.from(o)}function a(){return n.supportsCurves()}export{r as n,a as r,i as t};

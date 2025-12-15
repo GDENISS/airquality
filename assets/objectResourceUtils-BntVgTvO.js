@@ -1,0 +1,1 @@
+import"./vec4-S0YMw_hd.js";import"./resourceUtils-BN7laklz.js";import"./indexUtils-C2Ye2o88.js";import{n as e,t}from"./objectResourceUtils-ZbC-NZ33.js";export{e as fetch};

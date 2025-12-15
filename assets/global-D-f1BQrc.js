@@ -1,0 +1,1 @@
+var e={max:`320px`},t={max:`476px`},n={max:`768px`},r={max:`1152px`},i=`2px`,a=`0.25rem`,o=`0.5rem`;export{i as a,e as i,n,o,t as r,a as s,r as t};

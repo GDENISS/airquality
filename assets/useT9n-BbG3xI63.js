@@ -1,0 +1,1 @@
+import{cx as e}from"./index-CGaqQAhr.js";import{n as t}from"./controllers-CTtye2oY.js";var n=t(e);export{n as t};

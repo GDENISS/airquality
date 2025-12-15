@@ -1,0 +1,1 @@
+import{AM as e,FM as t,MM as n,NM as r,PM as i,jM as a,kM as o}from"./index-CGaqQAhr.js";export{o as addOrUpdateResources,i as fetchResources,e as removeAllResources,r as removeResource};

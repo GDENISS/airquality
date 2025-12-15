@@ -1,0 +1,1 @@
+import{xP as e}from"./index-CGaqQAhr.js";export{e as projectBuffer};

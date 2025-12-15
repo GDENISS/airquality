@@ -1,0 +1,1 @@
+import{SW as e,TO as t,XB as n}from"./index-CGaqQAhr.js";function r(r){if(!r)return[];let i=t(r)?[r]:n.isCollection(r)?r.toArray():Array.isArray(r)?r:[];return i=i?.filter(e),(i?.length??0)===0?[]:i}export{r as t};

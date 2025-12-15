@@ -1,0 +1,1 @@
+import{GH as e,TO as t,XB as n}from"./index-CGaqQAhr.js";function r(e){return n.isCollection(e)?e.toArray():Array.isArray(e)?e:i(e)||t(e)||s(e)?[e]:a}function i(e){return typeof e==`number`||typeof e==`string`}var a=[],o=e();function s(e){return e.declaredClass===`esri.views.3d.layers.i3s.PointCloudGraphic`}export{i as n,o as r,r as t};

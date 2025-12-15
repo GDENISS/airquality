@@ -1,0 +1,1 @@
+import{Ix as e,Mx as t,px as n,vx as r}from"./index-CGaqQAhr.js";var i={validationContainer:`validation-container`},a=()=>{},o=({scale:o,status:s,id:c,icon:l,message:u,ref:d})=>e`<div class=${n(i.validationContainer)} ${r(d||a)}><calcite-input-message aria-live=polite .icon=${l} id=${c??t} .scale=${o} .status=${s}>${u}</calcite-input-message></div>`;export{o as t};

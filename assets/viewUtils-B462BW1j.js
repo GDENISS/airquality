@@ -1,0 +1,1 @@
+import{HP as e,Qj as t,cI as n,nm as r,qN as i,yI as a}from"./index-CGaqQAhr.js";function o(e,t,r,i){let o=r.projectToRenderScreen(e,l),s=r.projectToRenderScreen(t,u);return o==null||s==null?null:(n(i,s,o),a(i,i),i)}function s(n,i,a,o,s=e()){let l=t(c,n);return l[2]=r(o,l,i,a)||0,o.renderCoordsHelper.toRenderCoords(l,i,s),s}var c=e(),l=i(),u=i();export{s as n,o as t};

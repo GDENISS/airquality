@@ -1,0 +1,1 @@
+import{BW as e,oV as t,rV as n}from"./index-CGaqQAhr.js";var r=r=>{let i=r,a=class extends i{get availableFields(){return this.layer.fieldsIndex.fields.map(e=>e.name)}};return e([t()],a.prototype,`layer`,void 0),e([t({readOnly:!0})],a.prototype,`availableFields`,null),a=e([n(`esri.views.layers.OGCFeatureLayerView`)],a),a};export{r as t};

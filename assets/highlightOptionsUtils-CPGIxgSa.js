@@ -1,0 +1,1 @@
+import{BT as e}from"./index-CGaqQAhr.js";function t(e){return e?.name??`default`}export{t};

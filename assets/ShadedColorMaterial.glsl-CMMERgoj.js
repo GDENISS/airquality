@@ -1,0 +1,1 @@
+import{n as e}from"./ShadedColorMaterial.glsl-Clzoq5Sk.js";export{e as build};

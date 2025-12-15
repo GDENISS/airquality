@@ -1,0 +1,1 @@
+import{c as e}from"./constraints-C0XzAOj-.js";import{n as t}from"./EdgeSnappingCandidate-D1i7mG2U.js";import{t as n}from"./PointSnappingHint-Bb3oZBAy.js";var r=class extends t{constructor(t){super({...t,constraint:new e(t.targetPoint)})}get hints(){return[new n(this.targetPoint,this.isDraped,this.domain)]}};export{r as t};

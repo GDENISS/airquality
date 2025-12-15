@@ -1,0 +1,1 @@
+import{_t as e,y as t}from"./UnitFactory-UZe4i9z1.js";var n=class extends t{getOperatorType(){return 9}execute(t,n,r,i){return e(t,n,r,32,i)}};export{n as t};

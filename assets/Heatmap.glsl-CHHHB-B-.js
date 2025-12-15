@@ -1,0 +1,3 @@
+import{Cw as e,Ew as t,Nw as n,Ow as r,jw as i}from"./index-CGaqQAhr.js";function a(a){let o=new e;return o.include(i),o.fragment.uniforms.add(new t(`densityMap`,e=>e.densityMap),new t(`tex`,e=>e.colorRamp),new r(`densityNormalizer`,e=>1/(e.maxDensity-e.minDensity)),new r(`minDensity`,e=>e.minDensity),new r(`densityMultiplier`,e=>3/(e.searchRadius*e.searchRadius*Math.PI)*(a.usesHalfFloat?4:1))).main.add(n`float density = texture(densityMap, uv).r * densityMultiplier;
+float densityRatio = (density - minDensity) * densityNormalizer;
+fragColor = texture(tex, vec2(clamp(densityRatio, 0.0, 1.0), 0.5));`),o}var o=Object.freeze(Object.defineProperty({__proto__:null,build:a},Symbol.toStringTag,{value:`Module`}));export{a as n,o as t};

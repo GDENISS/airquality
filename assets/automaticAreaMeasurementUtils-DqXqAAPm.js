@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n,t as r}from"./geodesicAreaMeasurementUtils-uMB4hm47.js";var i=r=>({autoAreaByElevationMode(i,a,o=t()){return a===`on-the-ground`?r.geodesicArea(i)??e(i,o):n(i,o)},autoArea2D(e,n=t()){return this.autoAreaByElevationMode(e,`on-the-ground`,n)}}),a=null;async function o(){return a||=i(await r()),a}export{o as t};

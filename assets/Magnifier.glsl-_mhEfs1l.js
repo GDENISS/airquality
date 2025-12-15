@@ -1,0 +1,1 @@
+import{$c as e,Qc as t}from"./index-CGaqQAhr.js";export{t as MagnifierPassParameters,e as build};

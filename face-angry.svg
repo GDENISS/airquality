@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Circle background -->
+  <circle cx="50" cy="50" r="45" fill="#ef4444" stroke="#dc2626" stroke-width="3"/>
+  <!-- Angry eyebrows -->
+  <line x1="25" y1="35" x2="45" y2="42" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <line x1="75" y1="35" x2="55" y2="42" stroke="#000" stroke-width="4" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <circle cx="35" cy="45" r="5" fill="#000"/>
+  <circle cx="65" cy="45" r="5" fill="#000"/>
+  <!-- Angry frown -->
+  <path d="M 30 72 Q 50 57 70 72" stroke="#000" stroke-width="3" fill="none" stroke-linecap="round"/>
+</svg>

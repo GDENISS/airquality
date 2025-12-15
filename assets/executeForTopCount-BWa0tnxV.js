@@ -1,0 +1,1 @@
+import{SM as e}from"./index-CGaqQAhr.js";import"./urlUtils-fcZn35A-.js";import{t}from"./queryTopFeatures-CySH9eYe.js";import{t as n}from"./TopFeaturesQuery-t0-9qlr4.js";async function r(r,i,a){return(await t(e(r),n.from(i),{...a})).data.count}export{r as executeForTopCount};
