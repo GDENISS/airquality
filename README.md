@@ -2,6 +2,27 @@
 
 A comprehensive web application for visualizing and analyzing air quality data in Nairobi, Kenya. This interactive platform features real-time air quality monitoring, NDVI (Normalized Difference Vegetation Index) analysis, 3D mapping with ArcGIS, and crowdsourced environmental data collection.
 
+## 🚀 Quick Start
+
+**Get up and running in 3 steps:**
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/GDENISS/airquality.git
+cd airquality
+
+# 2. Install dependencies
+npm install
+
+# 3. Create environment file and start dev server
+cp .env.example .env
+npm run dev
+```
+
+Open [http://localhost:5173](http://localhost:5173) in your browser and you're ready to explore!
+
+> **Note**: The app will work with the default `.env.example` values for initial testing. For production use, get your own API token from [AirQo Platform](https://platform.airqo.net/).
+
 ## 📋 Table of Contents
 
 - [Features](#-features)
@@ -138,6 +159,29 @@ npm run preview
 
 This starts a local server to preview the built application.
 
+## 🎮 Using the Application
+
+### Navigation
+
+The application features a beautiful floating navigation bar at the bottom of the screen with 4 main sections:
+
+1. **Home** 🏠 - Interactive landing page showcasing Nairobi's environmental transformation
+2. **Map** 🗺️ - 3D ArcGIS visualization with air quality data overlays
+3. **Charts** 📊 - NDVI data analysis and visualization
+4. **Let's Flip It** ❤️ - Community crowdsourcing platform
+
+### Keyboard Shortcuts
+
+- **Arrow Left (←)**: Navigate to previous section
+- **Arrow Right (→)**: Navigate to next section
+
+### Tips
+
+- The navigation bar highlights the current section in yellow
+- Hover over navigation icons to see section names
+- Use the chevron buttons on either side for quick navigation
+- All sections are fully responsive and work on various screen sizes
+
 ## 📜 Available Scripts
 
 | Command | Description |
@@ -207,6 +251,27 @@ airquality/
 ### Utilities
 - **class-variance-authority**: Component variant management
 - **clsx & tailwind-merge**: Conditional class name utilities
+
+## ⚠️ Important Notes
+
+### ArcGIS Requirements
+
+- The 3D map functionality requires **internet connectivity** to load ArcGIS resources
+- ArcGIS JavaScript API is loaded from CDN (see `index.html`)
+- First load may take longer as it downloads map tiles and 3D assets
+- The app uses ArcGIS API version 4.34.8
+
+### Environment Variables
+
+- All environment variables must be prefixed with `VITE_` to be accessible in the React app
+- Changes to `.env` require a dev server restart to take effect
+- Never commit your `.env` file to version control (it's in `.gitignore`)
+
+### Performance Considerations
+
+- The React Compiler is enabled for automatic optimizations
+- Initial build time may be longer but provides better runtime performance
+- Large ArcGIS bundles are code-split for better loading performance
 
 ## 🔍 Troubleshooting
 
